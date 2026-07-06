@@ -1306,7 +1306,7 @@
                                             value={heroImage} 
                                             onChange={(e) => setHeroImage(e.target.value)}
                                             className="w-full p-2 border border-gray-300 rounded-md focus:ring-usfq-red focus:border-usfq-red mb-2"
-                                            placeholder="https://i.ibb.co/..."
+                                            placeholder="https://..."
                                         />
                                         <input 
                                             type="file" 
@@ -1318,7 +1318,7 @@
                                             }}
                                             className="w-full p-1 border border-gray-300 rounded-md file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-red-50 file:text-usfq-red hover:file:bg-red-100"
                                         />
-                                        {isUploadingHero && <p className="text-xs text-blue-600 mt-2"><i className="fas fa-spinner fa-spin mr-1"></i> Subiendo a la nube...</p>}
+                                        {isUploadingHero && <p className="text-xs text-blue-600 mt-2"><i className="fas fa-spinner fa-spin mr-1"></i> Procesando imagen...</p>}
                                         {heroImage && !isUploadingHero && <p className="text-xs text-green-600 mt-2"><i className="fas fa-check-circle mr-1"></i> ¡Imagen enlazada!</p>}
                                     </div>
                                 )}
@@ -1361,7 +1361,7 @@
                                                                 value={tarjeta.imagen} 
                                                                 onChange={(e) => updateTarjeta(tarjeta.id, 'imagen', e.target.value)}
                                                                 className="w-full p-2 text-sm border border-gray-300 rounded-md focus:ring-usfq-red focus:border-usfq-red mb-2"
-                                                                placeholder="https://i.ibb.co/..."
+                                                                placeholder="https://..."
                                                             />
                                                             <input 
                                                                 type="file" 
@@ -1378,7 +1378,7 @@
                                                                 }}
                                                                 className="w-full text-sm text-gray-500 file:mr-4 file:py-1 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-gray-50 file:text-gray-700 hover:file:bg-gray-100"
                                                             />
-                                                            {uploadingCards[tarjeta.id] && <p className="text-xs text-blue-600 mt-2"><i className="fas fa-spinner fa-spin mr-1"></i> Subiendo a la nube...</p>}
+                                                            {uploadingCards[tarjeta.id] && <p className="text-xs text-blue-600 mt-2"><i className="fas fa-spinner fa-spin mr-1"></i> Procesando imagen...</p>}
                                                             {tarjeta.imagen && !uploadingCards[tarjeta.id] && <p className="text-xs text-green-600 mt-2"><i className="fas fa-check-circle mr-1"></i> ¡Imagen enlazada!</p>}
                                                         </div>
                                                         <div>
